@@ -1,0 +1,31 @@
+# Inner planets plus a comet and a probe, 4 years, 4th-order symplectic integrator.
+name = "inner-solar-system"
+seed = 42
+
+[scenario]
+preset = "solar_system"
+options = { planets = ["Mercury", "Venus", "Earth", "Mars"] }
+
+[[bodies]]
+name = "Comet"
+mass = 1e14
+orbit = { around = "Sun", a = "3 AU", e = 0.8, inc = "20 deg", M = "180 deg" }
+
+[[bodies]]
+name = "Probe"
+mass = 1000
+pos = ["1.2 AU", 0, 0]
+vel = [0, "28 km/s", "2 km/s"]
+
+[simulation]
+dt = "0.25 d"
+duration = "4 yr"
+integrator = "yoshida4"
+
+[events]
+escape_radius = "50 AU"
+close_approach = "0.05 AU"
+
+[output]
+sample_every = 8
+primary = "Sun"

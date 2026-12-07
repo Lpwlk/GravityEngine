@@ -1,0 +1,20 @@
+# 256-star Plummer sphere in Hénon units, watch the Lagrangian radii and escapers.
+name = "plummer-256"
+seed = 7
+
+[scenario]
+preset = "plummer"
+options = { n = 256 }
+
+[simulation]
+dt = 0.004
+duration = 20
+softening = 0.01
+
+[events]
+escape_radius = 15
+close_approach = 0.002
+check_every = 10
+
+[output]
+sample_every = 25

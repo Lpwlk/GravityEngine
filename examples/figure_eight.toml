@@ -1,0 +1,13 @@
+# Three equal masses chasing each other on a figure-eight (G = m = 1 units).
+name = "figure-eight"
+
+[scenario]
+preset = "figure_eight"
+
+[simulation]
+dt = 1e-3
+duration = 18.97774194   # three periods
+integrator = "yoshida4"
+
+[output]
+sample_every = 10

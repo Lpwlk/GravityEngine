@@ -1,0 +1,19 @@
+# The scenario from the legacy gravity_engine.py __main__ block.
+name = "star-field"
+seed = 1234
+
+[scenario]
+preset = "star_field"
+options = { n = 16, star_mass = 1e30, extent = 1e12, drift = [0, 0, 1000] }
+
+[simulation]
+dt = "1 d"
+duration = "5000 d"
+softening = "1e7 m"
+
+[events]
+escape_radius = 3e14
+
+[output]
+sample_every = 2
+primary = "Star"
